@@ -27,11 +27,11 @@ The analysis was done using **Python, Pandas, Matplotlib, and Seaborn**.
 ##  Project Structure
  Ecommerce-Sales-Analysis
 ┣  notebooks
-┃ ┗ analysis.ipynb
+┃ ┗ Amazon_Sale_Report.ipynb
 ┣  docs
-┃ ┗ documentation.pdf
+┃ ┗ Documentation.docx
 ┣  presentation
-┃ ┗ final_presentation.pdf
+┃ ┗ Presentation.pptx
 ┣  dataset.csv (sample, if allowed to share)
 ┗ README.md
 
@@ -48,9 +48,9 @@ The analysis was done using **Python, Pandas, Matplotlib, and Seaborn**.
 ##  How to Run
 1. Clone the repository:
    ```bash
-   git clone https://github.com/username/Ecommerce-Sales-Analysis.git
+   git clone [https://github.com/username/Ecommerce-Sales-Analysis.git](https://github.com/Ahmed-Abdelrahman03/Amazon-Ecommerce-Sales-Analysis)
 
-jupyter notebook notebooks/analysis.ipynb
+jupyter notebook [notebooks/analysis.ipynb](https://github.com/Ahmed-Abdelrahman03/Amazon-Ecommerce-Sales-Analysis/blob/main/Amazon_Sale_Report.ipynb)
 
 
  Sample Visualization
@@ -66,7 +66,7 @@ attachments/assets/05ca34f7-c56e-4722-87e1-73c4824fb681" />
 
  Presentation
 
-You can view the full presentation here.
+You can view the full presentation here[https://github.com/Ahmed-Abdelrahman03/Amazon-Ecommerce-Sales-Analysis/blob/main/Presentation.pptx].
 
 
 Author
