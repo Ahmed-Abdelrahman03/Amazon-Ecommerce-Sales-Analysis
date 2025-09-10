@@ -48,7 +48,7 @@ The analysis was done using **Python, Pandas, Matplotlib, and Seaborn**.
 ##  How to Run
 1. Clone the repository:
    ```bash
-   git clone https://github.com/Ahmed-Abdelrahman03/Amazon-Ecommerce-Sales-Analysis/tree/main
+   https://github.com/Ahmed-Abdelrahman03/Amazon-Ecommerce-Sales-Analysis/tree/main
 )
 
 jupyter notebook [notebooks/analysis.ipynb](https://github.com/Ahmed-Abdelrahman03/Amazon-Ecommerce-Sales-Analysis/blob/main/Amazon_Sale_Report.ipynb)
